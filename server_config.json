@@ -1,0 +1,29 @@
+{
+    "mcpServers": {
+        
+        "research": {
+            "command": "uv",
+            "args": ["run", "src/research_server.py"]
+        }
+
+        ,
+
+        "fetch": {
+            "command": "uvx",
+            "args": ["mcp-server-fetch"]
+        }
+
+        ,
+
+         "filesystem": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-filesystem",
+                "."
+            ]
+        }
+
+
+    }
+}

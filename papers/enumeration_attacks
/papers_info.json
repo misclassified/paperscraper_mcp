@@ -1,0 +1,57 @@
+{
+  "1002.0063v2": {
+    "title": "Enumeration Order Reducibility",
+    "authors": [
+      "Ali Akbar Safilian",
+      "Farzad Didehvar"
+    ],
+    "summary": "In this article we define a new reducibility based on the enumeration orders of r.e. sets.",
+    "pdf_url": "https://arxiv.org/pdf/1002.0063v2",
+    "published": "2010-01-30"
+  },
+  "2010.10314v6": {
+    "title": "The complexity of finding and enumerating optimal subgraphs to represent spatial correlation",
+    "authors": [
+      "Jessica Enright",
+      "Duncan Lee",
+      "Kitty Meeks",
+      "William Pettersson",
+      "John Sylvester"
+    ],
+    "summary": "Understanding spatial correlation is vital in many fields including epidemiology and social science. Lee, Meeks and Pettersson (Stat. Comput. 2021) recently demonstrated that improved inference for areal unit count data can be achieved by carrying out modifications to a graph representing spatial correlations; specifically, they delete edges of the planar graph derived from border-sharing between geographic regions in order to maximise a specific objective function. In this paper we address the computational complexity of the associated graph optimisation problem. We demonstrate that this problem cannot be solved in polynomial time unless P = NP; we further show intractability for two simpler variants of the problem. We follow these results with two parameterised algorithms that exactly solve the problem. Both of these solve not only the decision problem, but also enumerate all solutions with polynomial time precalculation, delay, and postcalculation time in respective restricted settings. For this problem, efficient enumeration allows the uncertainty in the spatial correlation to be utilised in the modelling. The first enumeration algorithm utilises dynamic programming on a tree decomposition, and has polynomial time precalculation and linear delay if both the treewidth and maximum degree are bounded. The second algorithm is restricted to problem instances with maximum degree three, as may arise from triangulations of planar surfaces, but can output all solutions with FPT precalculation time and linear delay when the maximum number of edges that can be removed is taken as the parameter.",
+    "pdf_url": "https://arxiv.org/pdf/2010.10314v6",
+    "published": "2020-10-20"
+  },
+  "2301.13785v3": {
+    "title": "Commitment Against Front Running Attacks",
+    "authors": [
+      "Andrea Canidio",
+      "Vincent Danos"
+    ],
+    "summary": "We provide a game-theoretic analysis of the problem of front-running attacks. We use it to distinguish attacks from legitimate competition among honest users for having their transactions included earlier in the block. We also use it to introduce an intuitive notion of the severity of front-running attacks. We then study a simple commit-reveal protocol and discuss its properties. This protocol has costs because it requires two messages and imposes a delay. However, we show that it prevents the most severe front-running attacks while preserving legitimate competition between users, guaranteeing that the earliest transaction in a block belongs to the honest user who values it the most. When the protocol does not fully eliminate attacks, it nonetheless benefits honest users because it reduces competition among attackers (and overall expenditure by attackers).",
+    "pdf_url": "https://arxiv.org/pdf/2301.13785v3",
+    "published": "2023-01-31"
+  },
+  "1303.1749v2": {
+    "title": "Simplifying Energy Optimization using Partial Enumeration",
+    "authors": [
+      "Carl Olsson",
+      "Johannes Ulen",
+      "Yuri Boykov",
+      "Vladimir Kolmogorov"
+    ],
+    "summary": "Energies with high-order non-submodular interactions have been shown to be very useful in vision due to their high modeling power. Optimization of such energies, however, is generally NP-hard. A naive approach that works for small problem instances is exhaustive search, that is, enumeration of all possible labelings of the underlying graph. We propose a general minimization approach for large graphs based on enumeration of labelings of certain small patches. This partial enumeration technique reduces complex high-order energy formulations to pairwise Constraint Satisfaction Problems with unary costs (uCSP), which can be efficiently solved using standard methods like TRW-S. Our approach outperforms a number of existing state-of-the-art algorithms on well known difficult problems (e.g. curvature regularization, stereo, deconvolution); it gives near global minimum and better speed.\n  Our main application of interest is curvature regularization. In the context of segmentation, our partial enumeration technique allows to evaluate curvature directly on small patches using a novel integral geometry approach.",
+    "pdf_url": "https://arxiv.org/pdf/1303.1749v2",
+    "published": "2013-03-07"
+  },
+  "1712.04107v2": {
+    "title": "Attack Vulnerability of Complex Networks in Center-Based Strategies",
+    "authors": [
+      "Divya Sindhu Lekha",
+      "Kannan Balakrishnan"
+    ],
+    "summary": "Central nodes are critical in establishing structural connectivity in a complex network. Attacking such nodes can create real havoc in a complex system. We propose attack strategies based on four types of centers, namely betweenness center, degree center, median, and center. We study the vulnerability of synthetic as well as real-world networks in these center-based attacks. These attacks are node-removal attacks which involve identifying the central node set and removing them from the network. We observed that the attacks based on recalculated network information are more efficient than ones based on initial network information. This work shows that the median-based attack, which is a novel strategy proposed in this work, is highly destructive in real as well as synthetic networks.",
+    "pdf_url": "https://arxiv.org/pdf/1712.04107v2",
+    "published": "2017-12-12"
+  }
+}
